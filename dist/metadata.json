@@ -2,14 +2,14 @@
   "name": "Merged AdGuard Home Blocklist",
   "homepage": "https://github.com/WY-WY-W/adguard-home-filter-merger",
   "license": "MIT",
-  "generated_at": "2026-12-14T19:26:57.133Z",
+  "generated_at": "2026-12-15T23:15:48.226Z",
   "generator": {
     "name": "filter-merger",
     "version": "1.0.0"
   },
   "config_path": "/home/runner/work/adguard-home-filter-merger/adguard-home-filter-merger/config.yaml",
   "config_hash": "6a0854513473be3ce4c4fdcadbeeccf9551ce97ec2285ea93dcb7f9eec2dafb9",
-  "output_hash": "19c88a2fbd35ed657a4a220d8468e3ec5c71a42bb239b0f3844edc5a9f7e5a13",
+  "output_hash": "08a963f2f6f40a62f5f5662446ad1f9b3ff62565c73e4d9fa610131d743c1233",
   "output_files": {
     "file": "dist/adguardhome-merged.txt",
     "metadata": "dist/metadata.json"
@@ -18,11 +18,11 @@
     "sources_total": 4,
     "sources_enabled": 4,
     "sources_disabled": 0,
-    "input_lines": 443488,
+    "input_lines": 445170,
     "empty_lines_removed": 0,
-    "duplicate_lines_removed": 83882,
+    "duplicate_lines_removed": 84717,
     "comment_lines_removed": 0,
-    "output_rules": 359606
+    "output_rules": 360453
   },
   "aggressive": {
     "compress": true,
@@ -36,14 +36,14 @@
       "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_1.txt",
       "enabled": true,
       "description": "Pre-processed AdGuard hostlist registry filter",
-      "linesIn": 205848,
+      "linesIn": 206265,
       "sourceHeaderRemoved": 9,
-      "linesAfterCommentFiltering": 205848,
-      "linesOut": 205848,
+      "linesAfterCommentFiltering": 206265,
+      "linesOut": 206265,
       "emptyLinesRemoved": 0,
       "duplicateLinesRemoved": 0,
       "commentLinesRemoved": 0,
-      "bytes": 4974490
+      "bytes": 4983942
     },
     {
       "name": "HaGeZi's Apple Tracker Blocklist",
@@ -64,14 +64,14 @@
       "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_48.txt",
       "enabled": true,
       "description": "Pre-processed AdGuard hostlist registry filter",
-      "linesIn": 237142,
+      "linesIn": 238407,
       "sourceHeaderRemoved": 9,
-      "linesAfterCommentFiltering": 237142,
-      "linesOut": 153630,
+      "linesAfterCommentFiltering": 238407,
+      "linesOut": 154060,
       "emptyLinesRemoved": 0,
-      "duplicateLinesRemoved": 83512,
+      "duplicateLinesRemoved": 84347,
       "commentLinesRemoved": 0,
-      "bytes": 5484211
+      "bytes": 5514954
     },
     {
       "name": "HaGeZi's Windows/Office Tracker Blocklist",
