@@ -2,14 +2,14 @@
   "name": "Merged AdGuard Home Blocklist",
   "homepage": "https://github.com/WY-WY-W/adguard-home-filter-merger",
   "license": "MIT",
-  "generated_at": "2026-12-18T09:43:02.025Z",
+  "generated_at": "2026-12-19T09:18:53.323Z",
   "generator": {
     "name": "filter-merger",
     "version": "1.0.0"
   },
   "config_path": "/home/runner/work/adguard-home-filter-merger/adguard-home-filter-merger/config.yaml",
   "config_hash": "6a0854513473be3ce4c4fdcadbeeccf9551ce97ec2285ea93dcb7f9eec2dafb9",
-  "output_hash": "d35b35ed6d484a04b43493a40fbb1935307cf2ab7120dfea400d7fb66e88114f",
+  "output_hash": "6d64dd21e9fea8659660209c4caedaf0476d60876afb0350ebc82ccba03c7d1b",
   "output_files": {
     "file": "dist/adguardhome-merged.txt",
     "metadata": "dist/metadata.json"
@@ -18,11 +18,11 @@
     "sources_total": 4,
     "sources_enabled": 4,
     "sources_disabled": 0,
-    "input_lines": 444202,
+    "input_lines": 444726,
     "empty_lines_removed": 0,
-    "duplicate_lines_removed": 85554,
+    "duplicate_lines_removed": 85770,
     "comment_lines_removed": 0,
-    "output_rules": 358648
+    "output_rules": 358956
   },
   "aggressive": {
     "compress": true,
@@ -36,56 +36,56 @@
       "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_1.txt",
       "enabled": true,
       "description": "Pre-processed AdGuard hostlist registry filter",
-      "linesIn": 207209,
+      "linesIn": 207539,
       "sourceHeaderRemoved": 9,
-      "linesAfterCommentFiltering": 207209,
-      "linesOut": 207209,
+      "linesAfterCommentFiltering": 207539,
+      "linesOut": 207539,
       "emptyLinesRemoved": 0,
       "duplicateLinesRemoved": 0,
       "commentLinesRemoved": 0,
-      "bytes": 5005050
+      "bytes": 5012462
     },
     {
       "name": "HaGeZi's Apple Tracker Blocklist",
       "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_67.txt",
       "enabled": true,
       "description": "Pre-processed AdGuard hostlist registry filter",
-      "linesIn": 98,
+      "linesIn": 97,
       "sourceHeaderRemoved": 9,
-      "linesAfterCommentFiltering": 98,
-      "linesOut": 81,
+      "linesAfterCommentFiltering": 97,
+      "linesOut": 80,
       "emptyLinesRemoved": 0,
       "duplicateLinesRemoved": 17,
       "commentLinesRemoved": 0,
-      "bytes": 3235
+      "bytes": 3203
     },
     {
       "name": "HaGeZi's Pro Blocklist",
       "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_48.txt",
       "enabled": true,
       "description": "Pre-processed AdGuard hostlist registry filter",
-      "linesIn": 236495,
+      "linesIn": 236689,
       "sourceHeaderRemoved": 9,
-      "linesAfterCommentFiltering": 236495,
-      "linesOut": 151311,
+      "linesAfterCommentFiltering": 236689,
+      "linesOut": 151290,
       "emptyLinesRemoved": 0,
-      "duplicateLinesRemoved": 85184,
+      "duplicateLinesRemoved": 85399,
       "commentLinesRemoved": 0,
-      "bytes": 5472838
+      "bytes": 5476872
     },
     {
       "name": "HaGeZi's Windows/Office Tracker Blocklist",
       "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_63.txt",
       "enabled": true,
       "description": "Pre-processed AdGuard hostlist registry filter",
-      "linesIn": 400,
+      "linesIn": 401,
       "sourceHeaderRemoved": 9,
-      "linesAfterCommentFiltering": 400,
+      "linesAfterCommentFiltering": 401,
       "linesOut": 47,
       "emptyLinesRemoved": 0,
-      "duplicateLinesRemoved": 353,
+      "duplicateLinesRemoved": 354,
       "commentLinesRemoved": 0,
-      "bytes": 14004
+      "bytes": 14013
     }
   ]
 }
